@@ -26,6 +26,7 @@ and [tic80-tools](../tic80-tools).
   Compatibility renderer, ETC2 ASTC import on for the universal mac
   export. The project name is only the window title, so it builds
   under any project name.
+- `example-claude.md` → `CLAUDE.md` and `example-assets-readme.md` → `assets_src/README.md`: a new game's graphics are `.aseprite` sources in `assets_src/` that WarpEngine Paint exports (`warpengine-paint`, the ttg plugin's `we-game-graphics` skill); never hand-written graphics data
 - `warp-template.json` — what *WarpEngine: New Game* (WarpEngine
   Toolbox) copies for "Start from the template only": the Makefile,
   the VS Code tasks, the export presets and the `hello/` files at the
