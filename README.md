@@ -31,7 +31,7 @@ and [tic80-tools](../tic80-tools).
   Toolbox) copies for "Start from the template only": the Makefile,
   the VS Code tasks, the export presets and the `hello/` files at the
   project root. The toolbox sets `PROJECT` and writes
-  `.woodpecker.yaml` and `metadata.json` itself.
+  `.woodpecker.yaml` and `we.metadata.json` itself.
 
 ## Dev container
 
